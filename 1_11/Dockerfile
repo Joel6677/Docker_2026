@@ -1,4 +1,4 @@
-FROM amazoncorretto:latest
+FROM amazoncorretto:8
 
 EXPOSE 8080
 
